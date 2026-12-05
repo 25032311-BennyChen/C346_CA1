@@ -76,7 +76,8 @@ Prevents overlapping saving operations.
 
 This feature ensures that successfully saved food records remain available even after the application is closed and restarted.
 ## ScreenShots
-<img alt="Screenshot 2026-12-05 215647.png" height="400" src="../../Users/User/OneDrive%20-%20Republic%20Polytechnic/Pictures/Screenshots/Screenshot%202026-12-05%20215647.png" width="200"/>
+
+<img alt="img_3.png" height="400" src="img_3.png" width="200"/>
 
 <img alt="img.png" height="400" src="img.png" width="200"/>
 
